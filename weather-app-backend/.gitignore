@@ -1,0 +1,9 @@
+weather-app-backend/venv/
+weather-app-backend/.env
+weather-app-backend/__pycache__/
+weather-app-backend/**/__pycache__/
+weather-app-backend/*.db
+weather-app-frontend/node_modules/
+weather-app-frontend/dist/
+.DS_Store
+*.log
