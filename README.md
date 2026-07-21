@@ -430,7 +430,7 @@ https://drive.google.com/...
 AI Engineer | Data Engineer | Full Stack Developer
 
 - GitHub: https://github.com/geethareddysamreddy
-- LinkedIn: https://www.linkedin.com/in/<your-linkedin-username>
+- LinkedIn: (https://www.linkedin.com/in/geetha-reddy-samreddy-1633b4228/)
 
 ---
 
